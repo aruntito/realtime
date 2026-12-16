@@ -2,7 +2,7 @@
 
 Build realtime features like chat, presence and live updates reliably. Use when adding websockets, live feeds, collaboration or notifications. Covers design for disconnects; server is source of truth; client optimism reconciles visibly; presence and typing are best-effort, never block core flows. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
 
-Part of the 99-skill locked one-stop kit at [aruntito/skills](https://github.com/aruntito/skills), built around the mistakes everyone makes with AI. Works with Muse, ChatGPT, Codex, Cursor, Grok Bot and any AI agent.
+Part of the 99-skill locked kit at [aruntito/skills](https://github.com/aruntito/skills). Works with Muse, ChatGPT, Codex, Cursor, Grok Bot and any AI agent.
 
 ## Install
 
@@ -10,9 +10,7 @@ Part of the 99-skill locked one-stop kit at [aruntito/skills](https://github.com
 npx skills add aruntito/realtime
 ```
 
-Or install the full kit: `npx skills add aruntito/skills --all`
-
-Each AI installs through its own route. See [PORTABILITY.md](PORTABILITY.md) for Muse, Dots, Grok Bot, Claude Code, ChatGPT, Codex, Cursor, Copilot, Gemini CLI, bots, and a paste-in fallback for any AI.
+Full kit: `npx skills add aruntito/skills --all`. Each AI installs through its own route, see [PORTABILITY.md](PORTABILITY.md).
 
 ## The skill, explained
 
@@ -23,7 +21,7 @@ Realtime is distributed systems wearing a friendly UI.
 
 1. Design for disconnects: reconnect, resync, missed-message catch-up.
 2. Server is source of truth.
-3. client optimism reconciles visibly.
+3. Client optimism reconciles visibly.
 4. Presence and typing are best-effort, never block core flows.
 5. Rate limit and authorise every channel subscription.
 6. Load test connection counts before launch day.
@@ -31,7 +29,7 @@ Realtime is distributed systems wearing a friendly UI.
 ## Rules
 
 - Polling is fine until it is not.
-- measure first.
+- Measure first.
 - Ordering and duplicates handled explicitly.
 - Teach the reflex: disconnect designed, server truth, channels authorised.
 
@@ -48,7 +46,7 @@ Use realtime when adding websockets, live feeds, collaboration or notifications.
 
 **Who:** Anyone doing this work with an AI agent, especially when adding websockets, live feeds, collaboration or notifications, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 12 method steps below in order, starting with: Design for disconnects: reconnect, resync, missed-message catch-up. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 6 method steps below in order, starting with: Design for disconnects: reconnect, resync, missed-message catch-up. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when adding websockets, live feeds, collaboration or notifications. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -69,29 +67,29 @@ Read it top to bottom. Each box in realtime must leave evidence the next box can
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are adding websockets, live feeds, collaboration or notifications. A careful run:
 
-1. Design for disconnects: reconnect, resync, missed-message catch-up.
-2. Server is source of truth.
-3. client optimism reconciles visibly.
-4. Presence and typing are best-effort, never block core flows.
-5. Rate limit and authorise every channel subscription.
-6. Load test connection counts before launch day.
+1. Design for disconnects: reconnect, resync, missed-message catch-up.. Evidence noted before moving on.
+2. Server is source of truth.. Evidence noted before moving on.
+3. Client optimism reconciles visibly.. Evidence noted before moving on.
+4. Presence and typing are best-effort, never block core flows.. Evidence noted before moving on.
+5. Rate limit and authorise every channel subscription.. Evidence noted before moving on.
+6. Load test connection counts before launch day.. Evidence noted before moving on.
 
 The output is the realtime result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- Polling is fine until it is not.
-- measure first.
-- Ordering and duplicates handled explicitly.
-- Teach the reflex: disconnect designed, server truth, channels authorised.
+- Ignoring this rule: polling is fine until it is not.
+- Ignoring this rule: measure first.
+- Ignoring this rule: ordering and duplicates handled explicitly.
+- Ignoring this rule: teach the reflex: disconnect designed, server truth, channels authorised.
 
 ## Finish checklist
 
 - [ ] Design for disconnects
 - [ ] Server is source of truth
-- [ ] client optimism reconciles visibly
+- [ ] Client optimism reconciles visibly
 - [ ] Presence and typing are besteffort never b
 - [ ] Rate limit and authorise every channel sub
 - [ ] Load test connection counts before launch
@@ -103,13 +101,13 @@ The output is the realtime result plus its evidence trail: checked, changed, sti
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Method steps: 6. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 15. Description length: 510 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 509 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for realtime: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -134,9 +132,9 @@ You get at the end: the realtime work finished, proof it was checked live, open 
 
 ## Common mistakes
 
-- Polling is fine until it is not.
-- measure first.
-- Ordering and duplicates handled explicitly.
+- Rushing past step 1 (design for disconnects: reconnect, resync, missed-message catch-up.) because the output already looks finished.
+- Rushing past step 2 (server is source of truth.) because the output already looks finished.
+- Rushing past step 3 (client optimism reconciles visibly.) because the output already looks finished.
 
 ## If it goes wrong
 
@@ -154,10 +152,6 @@ Stop before the damage spreads. For realtime, first protect what cannot be recre
 
 Pair realtime with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.
 
-## Complete kit
-
-This dedicated repo mirrors [aruntito/skills](https://github.com/aruntito/skills), the source of truth. 99 skills locked, covering foundation, build, security, business, planning, writing, AI and career. No skill 100. Existing skills only get stronger.
-
 ## License
 
-MIT. See [LICENSE](LICENSE). By Arun Dharavath, Founder and CEO of TITORA.
+MIT. By Arun Dharavath, Founder and CEO of TITORA.
